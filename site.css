@@ -43,7 +43,6 @@ main { padding-block: 40px 72px; min-height: 70vh; }
 .past .project img { filter: brightness(1.06) contrast(1.08); height: 100px; }
 .project:hover { text-decoration: none; }
 .project h3 { margin: 0 0 2px; }
-.project h3::before { content: "#\00a0"; }
 .project .tagline { margin: 0 0 8px; font-style: italic; }
 main > .tagline { margin: -6px 0 14px; font-style: italic; font-size: 1.17em; }
 .project p { margin: 0; }
@@ -69,6 +68,7 @@ h2[id] { scroll-margin-top: 20px; }
 .pubs h2 { font-size: 1.17em; margin: 40px 0 14px; padding-bottom: 5px; border-bottom: 1px solid #000; scroll-margin-top: 16px; }
 .pubs p { margin: 0 0 18px; line-height: 1.5; }
 .pubs p > br:last-child { display: none; }
+.pubs .venue { font-weight: 700; }
 
 .people-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 28px 18px; }
 .person .photo {
