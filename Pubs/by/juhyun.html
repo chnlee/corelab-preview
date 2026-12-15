@@ -1,0 +1,91 @@
+
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CoreLab Publications</title>
+  <link rel="icon" href="../../corelab_dragon.png">
+  <link rel="stylesheet" href="../../site.css?v=12151721">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght@400;500;700&amp;family=Roboto:ital,wght@0,400;0,700;1,400&amp;family=Open+Sans:ital,wght@0,400;0,700;1,400&amp;family=Figtree:ital,wght@0,400;0,700;1,400&amp;family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&amp;family=EB+Garamond:ital,wght@0,400;0,700;1,400&amp;display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+  <script>
+    (function () {
+      var m = /[?&]font=([a-z]+)/.exec(location.search), v = m && m[1];
+      try { if (v) localStorage.setItem('font', v); else v = localStorage.getItem('font'); } catch (e) {}
+      document.documentElement.setAttribute('data-font', v || 'times');
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="lab" href="../../index.html">
+        <img class="wordmark" src="../../corelab_trans_logo.png" alt="CoreLab">
+      </a>
+      <nav aria-label="Sections">
+        <a href="../../index.html">Home</a><a href="../../People/index.html">People</a><a href="../../Pubs/index.html" aria-current="page">Publications</a>      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    
+<script> 
+  function addMenuItem(menuid, menutext){
+  var ul = document.getElementById("pubmenu");
+  var li = document.createElement("li");
+  var a = document.createElement("a");
+  a.setAttribute("href", menuid);
+  // short labels for the one-line menu: "Conference", "Journal", "Theses", ...
+  menutext = menutext.replace(/^Refereed /, "").replace(/^International /, "").replace(/ Publications?$/, "");
+  a.appendChild(document.createTextNode(menutext));
+  li.appendChild(a);
+  ul.appendChild(li);
+}
+</script>
+ 
+<h1>Juhyun Kim's Publications</h1><nav><ul id="pubmenu"></ul></nav><div class="pubs"><H2 id="conference">Refereed International Conference Publications</H2><script> addMenuItem("#conference","Refereed International Conference Publications"); </script><p><b>Context-Aware Memory Profiling for Speculative Parallelism</b> [<a href="https://corelab.or.kr/Pubs/index.php?abs=1&amp;setselect=hipc17_camp">abstract</a>] (<a href="http://doi.org/10.1109/HiPC.2017.00045">IEEE Xplore</a>, <a href="https://corelab.or.kr/Pubs/hipc17_camp.pdf">PDF</a>)<br>Changsu Kim, Juhyun Kim, Juwon Kang, Jae W. Lee, and Hanjun Kim<br><i>Proceedings of the 24th IEEE International Conference on High
+Performance Computing, Data, and Analytics  (<span class="venue">HiPC</span>)</i>, December 2017.
+  
+  <br><b>Accept Rate: 22%</b><b> (42/184).  </b><br></p><H2 id="domestic">Refereed Domestic Publications</H2><script> addMenuItem("#domestic","Refereed Domestic Publications"); </script><p><b>Neural Network Optimization for GPU-based Deep Learning Applications Using Weight Matrix Rearrangement</b> [<a href="https://corelab.or.kr/Pubs/index.php?abs=1&amp;setselect=domestic16_dl">abstract</a>]<br>Juhyun Kim and Hanjun Kim<br><i>Proceedings of the KISS conference</i>, December 2016.
+  
+  <br></p><H2 id="thesis">Theses</H2><script> addMenuItem("#thesis","Theses"); </script><p><b>Context-Aware Memory Dependence Profiling</b> [<a href="https://corelab.or.kr/Pubs/index.php?abs=1&amp;setselect=mastersthesis_juhyun">abstract</a>] (<a href="https://corelab.or.kr/Pubs/mastersthesis_juhyun.pdf">PDF</a>)<br>Juhyun Kim<br>Master's Thesis, Department of Computer Science and Engineering,
+      Pohang University of Science and Technology, February 2017.
+  
+  <br></p>
+
+
+</div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>Compiler Optimization Research Laboratory · School of Electrical and Electronic Engineering, Yonsei University</span>
+    </div>
+  </footer>
+  <div class="style-pick" aria-label="Preview font">
+    <div><b>Font</b><a data-v="times">Times</a><a data-v="gsf">Google Sans Flex</a><a data-v="system">System</a><a data-v="figtree">Figtree</a><a data-v="roboto">Roboto</a><a data-v="opensans">Open Sans</a><a data-v="pretendard">Pretendard</a><a data-v="helvetica">Helvetica</a><a data-v="georgia">Georgia</a><a data-v="baskerville">Baskerville</a><a data-v="garamond">Garamond</a><a data-v="notoserif">Noto Serif</a></div>
+  </div>
+  <script>
+    (function () {
+      var root = document.documentElement, a = document.querySelectorAll('.style-pick a');
+      function mark() {
+        for (var i = 0; i < a.length; i++)
+          a[i].className = root.getAttribute('data-font') === a[i].getAttribute('data-v') ? 'on' : '';
+      }
+      for (var i = 0; i < a.length; i++) a[i].onclick = function () {
+        var v = this.getAttribute('data-v');
+        root.setAttribute('data-font', v);
+        try { localStorage.setItem('font', v); } catch (e) {}
+        mark();
+      };
+      mark();
+    })();
+  </script>
+</body>
+</html>
+

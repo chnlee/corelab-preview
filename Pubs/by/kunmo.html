@@ -1,0 +1,89 @@
+
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CoreLab Publications</title>
+  <link rel="icon" href="../../corelab_dragon.png">
+  <link rel="stylesheet" href="../../site.css?v=12151721">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght@400;500;700&amp;family=Roboto:ital,wght@0,400;0,700;1,400&amp;family=Open+Sans:ital,wght@0,400;0,700;1,400&amp;family=Figtree:ital,wght@0,400;0,700;1,400&amp;family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&amp;family=EB+Garamond:ital,wght@0,400;0,700;1,400&amp;display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+  <script>
+    (function () {
+      var m = /[?&]font=([a-z]+)/.exec(location.search), v = m && m[1];
+      try { if (v) localStorage.setItem('font', v); else v = localStorage.getItem('font'); } catch (e) {}
+      document.documentElement.setAttribute('data-font', v || 'times');
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="lab" href="../../index.html">
+        <img class="wordmark" src="../../corelab_trans_logo.png" alt="CoreLab">
+      </a>
+      <nav aria-label="Sections">
+        <a href="../../index.html">Home</a><a href="../../People/index.html">People</a><a href="../../Pubs/index.html" aria-current="page">Publications</a>      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    
+<script> 
+  function addMenuItem(menuid, menutext){
+  var ul = document.getElementById("pubmenu");
+  var li = document.createElement("li");
+  var a = document.createElement("a");
+  a.setAttribute("href", menuid);
+  // short labels for the one-line menu: "Conference", "Journal", "Theses", ...
+  menutext = menutext.replace(/^Refereed /, "").replace(/^International /, "").replace(/ Publications?$/, "");
+  a.appendChild(document.createTextNode(menutext));
+  li.appendChild(a);
+  ul.appendChild(li);
+}
+</script>
+ 
+<h1>Kunmo Jeong's Publications</h1><nav><ul id="pubmenu"></ul></nav><div class="pubs"><H2 id="conference">Refereed International Conference Publications</H2><script> addMenuItem("#conference","Refereed International Conference Publications"); </script><p><b>Selene: Cross-Level Barrier-Free Pipelining for Irregular Nested Loops in High-Level Synthesis</b> [<a href="https://corelab.or.kr/Pubs/index.php?abs=1&amp;setselect=cgo26_selene">abstract</a>] (<a href="http://ieeexplore.ieee.org/document/11395206">IEEE Xplore</a>, <a href="https://corelab.or.kr/Pubs/cgo26_selene.pdf">PDF</a>)<br>Sungwoo Yun, Seonyoung Cheon, Dongkwan Kim, Heelim Choi, Kunmo Jeong, Chan Lee, Yongwoo Lee, and Hanjun Kim<br><i>Proceedings of the 2026 International Symposium on Code Generation and Optimization (<span class="venue">CGO</span>)</i>, January 2026.
+  
+  <br><b>Accept Rate: 35%</b><b> (45/128).  </b><br></p><p><b>HALO: Loop-aware Bootstrapping Management for Fully Homomorphic Encryption</b> [<a href="https://corelab.or.kr/Pubs/index.php?abs=1&amp;setselect=asplos25_halo">abstract</a>] (<a href="http://dl.acm.org/doi/10.1145/3669940.3707275">ACM</a>)<br>Seonyoung Cheon, Yongwoo Lee, Hoyun Youm, Dongkwan Kim, Sungwoo Yun, Kunmo Jeong, Dongyoon Lee, and Hanjun Kim<br><i>Proceedings of the 30th ACM International Conference on Architectural Support for Programming Languages and Operating Systems 2025 (<span class="venue">ASPLOS</span>)</i>, April 2025.
+  
+  <br><b>Accept Rate: 12%</b><b> (65/510).  </b><br></p><H2 id="patent">Patents</H2><script> addMenuItem("#patent","Patents"); </script><p><b>Bootstrapping Operation Based Homomorphic Encryption Iteration Optimization Method and System Thereof</b> [<a href="https://corelab.or.kr/Pubs/index.php?abs=1&amp;setselect=patent24_bootstrapping">abstract</a>]<br>Hanjun Kim, Seonyoung Cheon, Yongwoo Lee, Hoyun Youm, Dongkwan Kim, Sungwoo Yun, and Kunmo Jeong<br>KR Patent App. 10-2024-0177483, December 2024.
+  
+  <br></p>
+
+
+</div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>Compiler Optimization Research Laboratory · School of Electrical and Electronic Engineering, Yonsei University</span>
+    </div>
+  </footer>
+  <div class="style-pick" aria-label="Preview font">
+    <div><b>Font</b><a data-v="times">Times</a><a data-v="gsf">Google Sans Flex</a><a data-v="system">System</a><a data-v="figtree">Figtree</a><a data-v="roboto">Roboto</a><a data-v="opensans">Open Sans</a><a data-v="pretendard">Pretendard</a><a data-v="helvetica">Helvetica</a><a data-v="georgia">Georgia</a><a data-v="baskerville">Baskerville</a><a data-v="garamond">Garamond</a><a data-v="notoserif">Noto Serif</a></div>
+  </div>
+  <script>
+    (function () {
+      var root = document.documentElement, a = document.querySelectorAll('.style-pick a');
+      function mark() {
+        for (var i = 0; i < a.length; i++)
+          a[i].className = root.getAttribute('data-font') === a[i].getAttribute('data-v') ? 'on' : '';
+      }
+      for (var i = 0; i < a.length; i++) a[i].onclick = function () {
+        var v = this.getAttribute('data-v');
+        root.setAttribute('data-font', v);
+        try { localStorage.setItem('font', v); } catch (e) {}
+        mark();
+      };
+      mark();
+    })();
+  </script>
+</body>
+</html>
+
