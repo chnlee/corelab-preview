@@ -1,0 +1,149 @@
+
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CoreLab: Compiler for AI Project</title>
+  <link rel="icon" href="corelab_dragon.png">
+  <link rel="stylesheet" href="site.css">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght@400;500;700&amp;family=Roboto:ital,wght@0,400;0,700;1,400&amp;family=Open+Sans:ital,wght@0,400;0,700;1,400&amp;family=Figtree:ital,wght@0,400;0,700;1,400&amp;family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&amp;family=EB+Garamond:ital,wght@0,400;0,700;1,400&amp;display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+  <script>
+    (function () {
+      var m = /[?&]font=([a-z]+)/.exec(location.search), v = m && m[1];
+      try { if (v) localStorage.setItem('font', v); else v = localStorage.getItem('font'); } catch (e) {}
+      document.documentElement.setAttribute('data-font', v || 'times');
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="lab" href="index.html">
+        <img class="wordmark" src="corelab_trans_logo.png" alt="CoreLab">
+      </a>
+      <nav aria-label="Sections">
+        <a href="index.html">Home</a><a href="People/index.html">People</a><a href="Pubs/index.html">Publications</a>      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <h1>Compiler for AI Project</h1>
+<p class="tagline">Compiler and system optimization for AI and emerging architectures</p>
+<p>
+Modern AI applications require increasingly large amounts of computation and memory, while computing platforms are becoming more heterogeneous with GPUs, FPGAs, and Processing-in-Memory (PIM) architectures with interconnect technology like NVLink, InfiniBand, and Compute-eXpress-Link (CXL).
+The C4AI project investigates compiler and system techniques that efficiently map AI and data-intensive workloads onto these emerging platforms.
+We develop hardware-aware compiler optimizations, memory and data-layout transformations, workload scheduling, and runtime resource management techniques to improve the performance and efficiency of next-generation computing systems.
+</p>
+
+<h2>Publications</h2>
+<div class="pubs"><H2 id="conference">Refereed International Conference Publications</H2><script> addMenuItem("#conference","Refereed International Conference Publications"); </script><p><b>MEPID-Join: Scaling Processing-in-DIMM Joins Using Adaptive Key-Level Replication</b> [<a href="https://corelab.or.kr/Pubs/index.php?abs=1&amp;setselect=vldb27_mepidjoin">abstract</a>] (<a href="http://doi.org/10.14778/3849423.3849424">PVLDB</a>)<br>Suhyun Lee, Hanna Cha, Chaemin Lim, Hanjun Kim, and Youngsok Kim<br>To Appear: <i>53rd International Conference on Very Large Data Bases (VLDB)</i>, August 2027.
+  
+  <br></p><p><b>LoCaLUT: Harnessing Capacity-Computation Tradeoffs for LUT-Based Inference in DRAM-PIM</b> [<a href="https://corelab.or.kr/Pubs/index.php?abs=1&amp;setselect=hpca26_localut">abstract</a>] (<a href="http://ieeexplore.ieee.org/abstract/document/11408523">IEEE Xplore</a>)<br>Junguk Hong, Changmin Shin, Sukjin Kim, Si Ung Noh, Taehee Kwon, Seongyeon Park, Hanjun Kim, Youngsok Kim, and Jinho Lee<br><i>Proceedings of the 32nd IEEE International Symposium on High-Performance Computer Architecture (HPCA)</i>, February 2026.
+  
+  <br><b><span style="color: #FF0033">Best Paper Candidate</span></b><br></p><p><b>Selene: Cross-Level Barrier-Free Pipelining for Irregular Nested Loops in High-Level Synthesis</b> [<a href="https://corelab.or.kr/Pubs/index.php?abs=1&amp;setselect=cgo26_selene">abstract</a>] (<a href="http://ieeexplore.ieee.org/document/11395206">IEEE Xplore</a>, <a href="https://corelab.or.kr/Pubs/cgo26_selene.pdf">PDF</a>)<br>Sungwoo Yun, Seonyoung Cheon, Dongkwan Kim, Heelim Choi, Kunmo Jeong, Chan Lee, Yongwoo Lee, and Hanjun Kim<br><i>Proceedings of the 2026 International Symposium on Code Generation and Optimization (CGO)</i>, January 2026.
+  
+  <br></p><p><b>SPID-Join: A Skew-resistant Processing-in-DIMM Join Algorithm Exploiting the Bank- and Rank-level Parallelisms of DIMMs</b> [<a href="https://corelab.or.kr/Pubs/index.php?abs=1&amp;setselect=sigmod25_spidjoin">abstract</a>] (<a href="http://dl.acm.org/doi/10.1145/3698827">ACM</a>)<br>Suhyun Lee, Chaemin Lim, Jinwoo Choi, Heelim Choi, Chan Lee, Yongjun Park, Kwanghyun Park, Hanjun Kim, and Youngsok Kim <br><i>Proceedings of the 2025 ACM SIGMOD International Conference on Management of Data (SIGMOD)</i>, June 2025.
+  
+  <br></p><p><b>PIM-CARE: A Compiler-Assisted Dynamic Resource Allocation Framework for Real-world DRAM PIM</b> [<a href="https://corelab.or.kr/Pubs/index.php?abs=1&amp;setselect=ics25_pimcare">abstract</a>] (<a href="http://dl.acm.org/doi/10.1145/3721145.3725777">ACM</a>)<br>Inyong Hwang*, Donghyeon Kim*, Seokwon Kang, Taehyeong Park, Taehoon Kim, Jiwon Seo, Hanjun Kim, Youngsok Kim, and Yongjun Park<br><i>Proceedings of the 39th ACM International Conference on Supercomputing (ICS)</i>, June 2025.
+  
+  <br></p><p><b>SparseWeaver: Converting Sparse Operations as Dense Operations on GPUs for Graph Workloads</b> [<a href="https://corelab.or.kr/Pubs/index.php?abs=1&amp;setselect=hpca25_sparseweaver">abstract</a>] (<a href="http://ieeexplore.ieee.org/document/10946718">IEEE Xplore</a>)<br>Shinnung Jeong, Liam Paul Cooper, Ju Min Lee, Heelim Choi, Nicholas Parnenzini, Chihyo Ahn, Yongwoo Lee, Hanjun Kim, and Hyesoon Kim<br><i>2025 IEEE International Symposium on High-Performance Computer Architecture (HPCA)</i>, March 2025.
+  
+  <br></p><p><b>Accelerating LLMs using an Efficient GEMM library and Target-aware Optimizations on Real-world PIM Devices</b> [<a href="https://corelab.or.kr/Pubs/index.php?abs=1&amp;setselect=cgo25_accelerate_llm">abstract</a>] (<a href="http://dl.acm.org/doi/10.1145/3696443.3708953">ACM</a>)<br>Hyeonchoel Kim, Taehoon Kim, Taehyeong Park, Donghyeon Kim, Yongseung Yu, Hanjun Kim, and Yongjun Park<br><i>Proceedings of the 2025 International Symposium on Code Generation and Optimization (CGO)</i>, March 2025.
+  
+  <br></p><p><b>Matrix Pattern-aware Partitioning and Auto-tuning Space Pruning for Graph Processing on GPU</b> [<a href="https://corelab.or.kr/Pubs/index.php?abs=1&amp;setselect=icce_asia24_graph">abstract</a>]<br>Shinnung Jeong and Hanjun Kim<br><i>The 9th International Conference On Consumer Electronics Asia (ICCE-ASIA)</i>, November 2024.
+  
+  <br></p><p><b>TeMCO: Tensor Memory Compiler Optimization across Tensor Decompositions in Deep Learning Inference</b> [<a href="https://corelab.or.kr/Pubs/index.php?abs=1&amp;setselect=icpp24_temco">abstract</a>] (<a href="http://dl.acm.org/doi/10.1145/3673038.3673048">ACM</a>, <a href="https://corelab.or.kr/Pubs/icpp24_teMCO.pdf">PDF</a>)<br>Seungbin Song, Ju Min Lee, Haeeun Jeong, Hyunho Kwon, Shinnung Jeong, Jaeho Lee, and Hanjun Kim<br><i>Proceedings of the 53rd International Conference on Parallel Processing (ICPP)</i>, August 2024.
+  
+  <br></p><p><b>CR2: Community-aware Compressed Regular Representation for Graph Processing on a GPU</b> [<a href="https://corelab.or.kr/Pubs/index.php?abs=1&amp;setselect=icpp24_cr2">abstract</a>] (<a href="http://dl.acm.org/doi/10.1145/3673038.3673056">ACM</a>)<br>Shinnung Jeong, Sungjun Cho, Yongwoo Lee, Hyunjun Park, Seonyeong Heo, Gwangsun Kim, Youngsok Kim, and Hanjun Kim<br><i>Proceedings of the 53rd International Conference on Parallel Processing (ICPP)</i>, August 2024.
+  
+  <br></p><p><b>PID-Comm: A Fast and Flexible Collective Communication Framework for Commodity Processing-in-DIMMs</b> [<a href="https://corelab.or.kr/Pubs/index.php?abs=1&amp;setselect=isca24_pidcomm">abstract</a>] (<a href="http://ieeexplore.ieee.org/document/10609669">IEEE Xplore</a>)<br>Junguk Hong, Si Ung Noh, Chaemin Lim, Seongyeon Park, Jeehyun Kim, Hanjun Kim, Youngsok Kim, and Jinho Lee<br><i>The 51st Annual International Symposium on Computer Architecture (ISCA)</i>, July 2024.
+  
+  <br></p><p><b>Virtual PIM: Resource-aware Dynamic DPU Allocation and Workload Scheduling Framework for Multi-DPU PIM Architecture</b> [<a href="https://corelab.or.kr/Pubs/index.php?abs=1&amp;setselect=pact24_virtual_pim">abstract</a>]<br>Donghyeon Kim, Taehoon Kim, Inyong Hwang, Taehyeong Park, Hanjun Kim, Youngsok Kim, and Yongjun Park<br><i>Proceedings of the 32nd International Conference on Parallel Architectures and Compilation Techniques (PACT)</i>, October 2023.
+  
+  <br></p><p><b>Occamy: Memory-efficient GPU Compiler for DNN Inference</b> [<a href="https://corelab.or.kr/Pubs/index.php?abs=1&amp;setselect=dac23_occamy">abstract</a>] (<a href="http://doi.org/10.1109/DAC56929.2023.10247839">IEEE Xplore</a>, <a href="http://github.com/corelab-src/occamy">Github</a>, <a href="https://corelab.or.kr/Pubs/dac23_occamy.pdf">PDF</a>)<br>Jaeho Lee, Shinnung Jeong, Seungbin Song, Kunwoo Kim, Heelim Choi, Youngsok Kim, and Hanjun Kim<br><i>Proceedings of the 60th Annual Design Automation Conference 2023 (DAC)</i>, July 2023.
+  
+  <br></p><p><b>Design and Analysis of a Processing-in-DIMM Join Algorithm: A Case Study with UPMEM DIMMs</b> [<a href="https://corelab.or.kr/Pubs/index.php?abs=1&amp;setselect=sigmod23_pidimm">abstract</a>] (<a href="http://doi.org/10.1145/3589258">ACM</a>)<br>Chaemin Lim, Suhyun Lee, Jinwoo Choi, Jounghoo Lee, Seongyeon Park, Hanjun Kim, Jinho Lee, and Youngsok Kim <br><i>Proceedings of the 2023 ACM SIGMOD International Conference on Management of Data (SIGMOD)</i>, June 2023.
+  
+  <br></p><p><b>Decoupling Schedule, Topology Layout, and Algorithm to Easily Enlarge the Tuning Space of GPU Graph Processing</b> [<a href="https://corelab.or.kr/Pubs/index.php?abs=1&amp;setselect=pact22_graphDSE">abstract</a>] (<a href="http://doi.org/10.1145/3559009.3569686">ACM</a>, <a href="https://corelab.or.kr/Pubs/pact22_graphDSE.pdf">PDF</a>)<br>Shinnung Jeong, Yongwoo Lee, Jaeho Lee, Heelim Choi, Seungbin Song, Jinho Lee, Youngsok Kim, and Hanjun Kim<br><i>Proceedings of the 31st International Conference on Parallel Architectures and Compilation Techniques (PACT)</i>, October 2022.
+  
+  <br></p><p><b>RTScale: Sensitivity-Aware Adaptive Image Scaling for Real-Time Object Detection</b> [<a href="https://corelab.or.kr/Pubs/index.php?abs=1&amp;setselect=ecrts22_rtscale">abstract</a>] (<a href="http://doi.org/10.4230/LIPIcs.ECRTS.2022.2">DOI</a>, <a href="https://corelab.or.kr/Pubs/ecrts22_rtscale.pdf">PDF</a>)<br>Seonyeong Heo, Shinnung Jeong, and Hanjun Kim<br><i>34th Euromicro Conference on Real-Time Systems (ECRTS)</i>, July 2022.
+  
+  <br></p><p><b>Real-Time Object Detection System with Multi-Path Neural Networks</b> [<a href="https://corelab.or.kr/Pubs/index.php?abs=1&amp;setselect=rtas20_object_detection">abstract</a>] (<a href="http://doi.org/10.1109/RTAS48715.2020.000-8">IEEE Xplore</a>, <a href="http://github.com/corelab-src/pytorch">PyTorch</a>, <a href="http://github.com/corelab-src/detectron">Detectron</a>, <a href="https://corelab.or.kr/Pubs/rtas20_object_detection.pdf">PDF</a>)<br>Seonyeong Heo, Sungjun Cho, Youngsok Kim, and Hanjun Kim<br><i>Proceedings of the IEEE Real-Time And Embedded Technology And Applications Symposium (RTAS)</i>, April 2020.
+  
+  <br></p><H2 id="journal">Refereed International Journal Publications</H2><script> addMenuItem("#journal","Refereed International Journal Publications"); </script><p><b>Peak-Memory-aware Partitioning and Scheduling for Multi-tenant DNN Model Inference</b> [<a href="https://corelab.or.kr/Pubs/index.php?abs=1&amp;setselect=jsa26_quilt">abstract</a>] (<a href="http://doi.org/10.1016/j.sysarc.2026.103696">ScienceDirect</a>)<br>Jaeho Lee, Ju Min Lee, Haeeun Jeong, Hyunho Kwon, Youngsok Kim, Yongjun Park, and Hanjun Kim<br><i>Journal of Systems Architecture</i>, Volume 173, Number 103696, April 2026.
+  
+  <br><b><span style="color: #FF0033">IF=4.1, Q1 (JCR 2025)</span></b><br></p><H2 id="workshop">Refereed Workshop Publications</H2><script> addMenuItem("#workshop","Refereed Workshop Publications"); </script><p><b>Comparative Analysis of Executing GPU Applications on FPGA: HLS vs. Soft GPU Approaches
+</b> [<a href="https://corelab.or.kr/Pubs/index.php?abs=1&amp;setselect=cgra24_hls">abstract</a>] (<a href="https://corelab.or.kr/Pubs/https://chihyoa.github.io/assets/Comparison_methods_of_Running_GPU_applications_on_FPGA(Revised).pdf">PDF</a>)<br>Chihyo Ahn, Shinnung Jeong, Liam Paul Cooper, Nicholas Parnenzini, and Hyesoon Kim<br><i>The Third International Workshop on Coarse-Grained Reconfigurable Architectures for High-Performance Computing
+ (CGRA)</i>, May 2024.
+  
+  <br></p><H2 id="poster">Refereed International Conference Poster</H2><script> addMenuItem("#poster","Refereed International Conference Poster"); </script><p><b>Approximation-based Inter-PE Communication-free Image Filtering for Commodity PIM</b> [<a href="https://corelab.or.kr/Pubs/index.php?abs=1&amp;setselect=dac25_applepim">abstract</a>]<br>Chan Lee, Shinnung Jeong, Heelim Choi, Jaeho Lee, Haeeun Jeong, Hoyun Youm, Ju Min Lee, and Hanjun Kim<br><i>Proceedings of the 62th Annual Design Automation Conference 2025 - (Poster) (DAC)</i>, June 2025.
+  
+  <br></p><p><b>PIM-Weaver: Compiler-Driven Adaptive Tensor Management with PIM-aware Data Layout</b> [<a href="https://corelab.or.kr/Pubs/index.php?abs=1&amp;setselect=cgo25src_pim_layout">abstract</a>]<br>Heelim Choi and Hanjun Kim<br><i>Student Research Competition (SRC), the 23rd ACM International Symposium on Code Generation and Optimization (CGO) (CGO)</i>, March 2025.
+  
+  <br></p><p><b>Peak-Memory-aware Partitioning and Scheduling for Multi-tenant DNN Model Inference</b> [<a href="https://corelab.or.kr/Pubs/index.php?abs=1&amp;setselect=cgo25_dnn_scheduling">abstract</a>]<br>Jaeho Lee and Hanjun Kim<br><i>Proceedings of the 23rd ACM International Symposium on Code Generation and Optimization Student Research Competition (SRC) (CGO)</i>, March 2025.
+  
+  <br></p><H2 id="domestic">Refereed Domestic Publications</H2><script> addMenuItem("#domestic","Refereed Domestic Publications"); </script><p><b>Neural Network Optimization for GPU-based Deep Learning Applications Using Weight Matrix Rearrangement</b> [<a href="https://corelab.or.kr/Pubs/index.php?abs=1&amp;setselect=domestic16_dl">abstract</a>]<br>Juhyun Kim and Hanjun Kim<br><i>Proceedings of the KISS conference</i>, December 2016.
+  
+  <br></p><H2 id="patent">Patents</H2><script> addMenuItem("#patent","Patents"); </script><p><b>Expansion System for Managing Virtual Address of Host and Extended Device and Operation Method</b> [<a href="https://corelab.or.kr/Pubs/index.php?abs=1&amp;setselect=patent26_expansion_system">abstract</a>]<br>Hanjun Kim, Ju Min Lee, Seokho Chae, and Kwangsik Shin<br>KR Patent App. 10-2026-0033981, February 2026.
+  
+  <br></p><p><b>Method and Apparatus for Executing a High-Level Synthesis (HLS) Pipeline</b> [<a href="https://corelab.or.kr/Pubs/index.php?abs=1&amp;setselect=patent25_hls">abstract</a>]<br>Hanjun Kim, Sungwoo Yun, Seonyoung Choen, Dongkwan Kim, Heelim Choi, Kunmo Jeong, Chan Lee, and Yongwoo Lee<br>KR Patent App. 10-2026-0035372, February 2026.
+  
+  <br></p><p><b>Method of Filtering Image</b> [<a href="https://corelab.or.kr/Pubs/index.php?abs=1&amp;setselect=patent25_filtering">abstract</a>]<br>Hanjun Kim, Chan Lee, Heelim Choi, Haeeun Jeong, Shiunnung Jeong, Jumin Lee, Jaeho Lee, and Hoyun Youm<br>KR Patent App. 10-2025-0181300, November 2025.
+  
+  <br></p><p><b>Method of Executing Kernel Using PIM Device and Method of Setting Kernel Execution Using PIM Device</b> [<a href="https://corelab.or.kr/Pubs/index.php?abs=1&amp;setselect=patent25_pim_kernel">abstract</a>]<br>Hanjun Kim, Heelim Choi, Chan Lee, Ju Min Lee, Jaeho Lee, Yongwoo Lee, Sungwoo Yun, and Dongkwan Kim<br>KR Patent App. 10-2025-0180869, November 2025.
+  
+  <br></p><p><b>Electronic Device for Performing Inference by Partitioning Neural Network Model in Multi-tenant Environment and Operating Method thereof</b> [<a href="https://corelab.or.kr/Pubs/index.php?abs=1&amp;setselect=patent25_multi_tenant">abstract</a>]<br>Hanjun Kim, Jaeho Lee, Hyunho Kwon, Jumin Lee, and Haeeun Jeong<br>KR Patent App. 10-2025-0130051, September 2025.
+  
+  <br></p><p><b>Device and Method with Control of Neural Network Bit Precision</b> [<a href="https://corelab.or.kr/Pubs/index.php?abs=1&amp;setselect=patent25_bit_precision">abstract</a>]<br>Hanjun Kim, Haeeun Jeong, Hyunho Kwon, Jaeho Lee, Jumin Lee, and Heelim Choi<br>KR Patent App. 10-2025-0016828, February 2025.
+  
+  <br></p><p><b>Compile Method and Apparatus for Neural Network</b> [<a href="https://corelab.or.kr/Pubs/index.php?abs=1&amp;setselect=patent24_compile_nn">abstract</a>]<br>Hanjun Kim, Seungbin Song, Hyunho Kwon, Jumin Lee, Haeeun Jeong, and Jaeho Lee<br>KR Patent App. 10-2024-0088419, July 2024.
+  
+  <br></p><p><b>Multiscale Object Detection Device and Method</b> [<a href="https://corelab.or.kr/Pubs/index.php?abs=1&amp;setselect=patent22_multiscale">abstract</a>]<br>Hanjun Kim, Seonyeong Heo, and Dongkwan Kim<br>KR Patent Number 10-2829715-0000, March 2022.
+  
+  
+    [<span>EPO Patent App. EP22216491.5, JP Patent Number 7517733 and US Patent Number US 12,524,987 B2</span>]
+  <br></p><H2 id="thesis">Theses</H2><script> addMenuItem("#thesis","Theses"); </script><p><b>Peak-Memory-aware Partitioning and Scheduling for Multi-tenant DNN Model Inference</b> [<a href="https://corelab.or.kr/Pubs/index.php?abs=1&amp;setselect=phdthesis_jaeho">abstract</a>] (<a href="https://corelab.or.kr/Pubs/phdthesis_jaeho.pdf">PDF</a>)<br>Jaeho Lee<br>Ph.D. Thesis, School of Electronical and Electronic Engineering,
+      Yonsei University, August 2026.
+  
+  <br></p><p><b>Decoupling Scheduling and Storage Formats for Balanced Graph Processing on a GPU</b> [<a href="https://corelab.or.kr/Pubs/index.php?abs=1&amp;setselect=phdthesis_shinnung">abstract</a>] (<a href="https://corelab.or.kr/Pubs/phdthesis_shinnung.pdf">PDF</a>)<br>Shinnung Jeong<br>Ph.D. Thesis, School of Electronical and Electronic Engineering,
+      Yonsei University, February 2025.
+  
+  <br></p><p><b>GPU/FPGA-based Hybrid Platform for Accelerating LLM Inference</b> [<a href="https://corelab.or.kr/Pubs/index.php?abs=1&amp;setselect=mastersthesis_hyunjun">abstract</a>] (<a href="https://corelab.or.kr/Pubs/mastersthesis_hyunjun.pdf">PDF</a>)<br>Hyunjun Park<br>Master's Thesis, School of Electronical and Electronic Engineering,
+      Yonsei University, February 2024.
+  
+  <br></p>
+
+
+</div>  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>Compiler Optimization Research Laboratory · School of Electrical and Electronic Engineering, Yonsei University</span>
+    </div>
+  </footer>
+  <div class="style-pick" aria-label="Preview font">
+    <div><b>Font</b><a data-v="times">Times</a><a data-v="gsf">Google Sans Flex</a><a data-v="system">System</a><a data-v="figtree">Figtree</a><a data-v="roboto">Roboto</a><a data-v="opensans">Open Sans</a><a data-v="pretendard">Pretendard</a><a data-v="helvetica">Helvetica</a><a data-v="georgia">Georgia</a><a data-v="baskerville">Baskerville</a><a data-v="garamond">Garamond</a><a data-v="notoserif">Noto Serif</a></div>
+  </div>
+  <script>
+    (function () {
+      var root = document.documentElement, a = document.querySelectorAll('.style-pick a');
+      function mark() {
+        for (var i = 0; i < a.length; i++)
+          a[i].className = root.getAttribute('data-font') === a[i].getAttribute('data-v') ? 'on' : '';
+      }
+      for (var i = 0; i < a.length; i++) a[i].onclick = function () {
+        var v = this.getAttribute('data-v');
+        root.setAttribute('data-font', v);
+        try { localStorage.setItem('font', v); } catch (e) {}
+        mark();
+      };
+      mark();
+    })();
+  </script>
+</body>
+</html>

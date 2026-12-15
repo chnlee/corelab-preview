@@ -1,0 +1,227 @@
+
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CoreLab: Compiler Optimization Research Laboratory</title>
+<meta name="google-site-verification" content="51LlnqxVmVg8tShWKVbMBhGkZedsUM6lcGZjuOVKXY0" />
+  <link rel="icon" href="corelab_dragon.png">
+  <link rel="stylesheet" href="site.css">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght@400;500;700&amp;family=Roboto:ital,wght@0,400;0,700;1,400&amp;family=Open+Sans:ital,wght@0,400;0,700;1,400&amp;family=Figtree:ital,wght@0,400;0,700;1,400&amp;family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&amp;family=EB+Garamond:ital,wght@0,400;0,700;1,400&amp;display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+  <script>
+    (function () {
+      var m = /[?&]font=([a-z]+)/.exec(location.search), v = m && m[1];
+      try { if (v) localStorage.setItem('font', v); else v = localStorage.getItem('font'); } catch (e) {}
+      document.documentElement.setAttribute('data-font', v || 'times');
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="lab" href="index.html">
+        <img class="wordmark" src="corelab_trans_logo.png" alt="CoreLab">
+      </a>
+      <nav aria-label="Sections">
+        <a href="index.html" aria-current="page">Home</a><a href="People/index.html">People</a><a href="Pubs/index.html">Publications</a>      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+  <div class="hero-text">
+    <p class="kicker">Yonsei University · School of Electrical and Electronic Engineering</p>
+    <h1>Compiler Optimization Research Laboratory</h1>
+    <p class="about">
+      The Core (<b>C</b>ompiler <b>O</b>ptimization <b>Re</b>search) Lab is a research lab led by professor
+      <a href="https://corelab.or.kr/~hanjun/">Hanjun Kim</a> in
+      <a href="http://ee.yonsei.ac.kr">the School of Electrical and Electronic Engineering</a> at
+      <a href="http://www.yonsei.ac.kr">Yonsei University</a>.
+    </p>
+    <p class="focus">
+      The focus of the CoreLab is the design of new compilers and computer systems to improve performance,
+      power-efficiency and security without burdening application developers especially for distributed
+      heterogeneous computer systems.
+    </p>
+  </div>
+</section>
+
+<div class="callout">
+<p>We are looking for new undergraduate/graduate students and
+researchers!!! If you are interested in CoreLab, please contact <a
+href="https://corelab.or.kr/~hanjun/">Prof. Hanjun Kim.</a> </p>
+</div>
+
+<h2>Projects</h2>
+<div class="projects">
+  <a class="project" href="compiler4ai.html">
+    <img src="compiler4ai.png" alt="">
+    <div class="project-body">
+    <h3>Compiler for AI Project</h3>
+    <p class="tagline">Compiler and system optimization for AI and emerging architectures</p>
+    <p>
+      Modern AI applications require increasingly large amounts of computation and memory, while computing platforms are becoming more heterogeneous with GPUs, FPGAs, and Processing-in-Memory (PIM) architectures with interconnect technology like NVLink, InfiniBand, and Compute-eXpress-Link (CXL).
+      The C4AI project investigates compiler and system techniques that efficiently map AI and data-intensive workloads onto these emerging platforms.
+      We develop hardware-aware compiler optimizations, memory and data-layout transformations, workload scheduling, and runtime resource management techniques to improve the performance and efficiency of next-generation computing systems.
+    </p>
+    </div>
+  </a>
+  <a class="project" href="ai4compiler.html">
+    <img src="ai4compiler.png" alt="">
+    <div class="project-body">
+    <h3>AI for Compiler Project</h3>
+    <p class="tagline">AI and LLM-assisted program optimization</p>
+    <p>
+      As programs and computing architectures become increasingly complex, finding effective compiler optimizations through conventional heuristics becomes more challenging.
+      The AI4C project explores how artificial intelligence and large language models can assist and automate compiler optimization.
+      We combine learning-based optimization with program analysis, compiler transformations, and runtime verification to discover effective optimization strategies while preserving program correctness and reliability.
+    </p>
+    </div>
+  </a>
+  <a class="project" href="security.html">
+    <img src="privacy-preserving.png" alt="">
+    <div class="project-body">
+    <h3>Privacy-Preserving Computing Project</h3>
+    <p class="tagline">Compiler and runtime systems for efficient secure computation</p>
+    <p>
+      Privacy-preserving computation enables sensitive data to be processed without exposing the underlying information, but advanced cryptographic techniques such as Fully Homomorphic Encryption introduce substantial computational overhead.
+      The Privacy-Preserving Computing project develops compiler and runtime techniques that make secure computation more practical and efficient.
+      We investigate automatic parameter and scale management, operation scheduling, bootstrapping optimization, and hardware-aware execution to reduce the cost of encrypted computation across diverse computing environments.
+    </p>
+    </div>
+  </a>
+</div>
+<details class="past">
+  <summary>Past projects</summary>
+  <div class="projects">
+  <a class="project" href="eumpan.html">
+    <img src="dragon.png" alt="">
+    <div class="project-body">
+    <h3>The Esperanto Project</h3>
+    <p class="tagline">A new IoT framework for manufacturers, programmers and users</p>
+    <p>
+      The Internet of Things (IoT) enables new services such as smart home and smart healthcare by
+      integrating diverse IoT devices. The Esperanto project proposes a novel IoT framework that allows
+      manufacturers to easily develop various IoT devices and their APIs, programmers to easily integrate
+      heterogeneous devices with right abstraction, and users to easily and safely control and customize
+      the IoT devices and programs.
+    </p>
+    </div>
+  </a>
+  <a class="project" href="parallelization.html">
+    <img src="twins.png" alt="">
+    <div class="project-body">
+    <h3>The Parallelization Project</h3>
+    <p class="tagline">New designs of domain specific accelerators and their compilers</p>
+    <p>
+      As state-of-the-art smartphones, tablet, laptops and servers adopt multicore processors with GPUs
+      and custom accelerators, computer systems become increasingly parallel and heterogeneous. The
+      parallelization project investigates domain specific programs such as deep learning and scientific
+      applications to find hardware acceleration opportunities, and proposes new hardware accelerators
+      and their compilers.
+    </p>
+    </div>
+  </a>
+  </div>
+</details>
+
+<h2>News</h2>
+<div class="news">
+  <ul>
+	<li><span class="date">May, 2026</span><p>Hoyun Youm, Chan Lee win the <span
+	style="color:#ff0033">1st Place</span> in Google Scheduling Competition at MLSys 2026!</p></li>
+  
+	<li><span class="date">June, 2025</span><p>Yongwoo Lee will join at <span
+	style="color:#ff0033">DGIST</span> as an assistant professor in 
+    July 2025 </p></li>
+  
+	<li><span class="date">April, 2025</span><p>Dongkwan Kim, Chan Lee, Seonyoung Cheon, Kunmo Jeong, Hoyun Youm, Sungwoo Yun, Yongwoo Lee wins the <span
+	style="color:#ff0033"> 3rd Place</span> in the ASPLOS 2025 / EuroSys 2025 Contest on a Optimized Neuron Kernel Interface (NKI) Implementation of Llama 3.2 1B (inference)! </p></li>
+
+  <li><span class="date">March, 2025</span><p>Hoyun Youm wins the <span
+	style="color:#ff0033"> Gold Medal</span> in the Graduate Student Research Competition at CGO 2025! </p></li>
+
+  <li><span class="date">February, 2025</span><p>Seonyoung Cheon wins the <span
+	style="color:#ff0033">Best Poster Award</span> at the 2025 KIISE Computer Systems Winter Workshop! </p></li>
+
+  <li><span class="date">February, 2024</span><p>Seonyoung Cheon, Yongwoo Lee, Dongkwan Kim, Ju Min Lee win the <span
+	style="color:#ff0033"> Silver Prize</span> in 30th Humantech Paper Awards hosted by Samsung! </p></li>
+
+	<li><span class="date">January 23, 2024</span><p>Seonyoung Cheon wins the <span
+	style="color:#ff0033">Best Poster Award</span> at the 2024 KIISE
+	Computer Systems Winter Workshop! </p></li>
+
+	<li><span class="date">January, 2024</span><p>Yongwoo Lee wins the <span
+	style="color:#ff0033"> Excellent Academic Paper award</span> in Yonsei University! </p></li>
+	
+  <li><span class="date">September, 2023</span><p>Yongwoo Lee, Seonyoung Cheon, Dongkwan Kim, Hoyun Youm win the <span
+	style="color:#ff0033"> Minister of Science and ICT Award</span> in ICT Challenge hosted by the Ministry of Science and ICT! </p></li>
+
+	<li><span class="date">August, 2022</span><p>Seonyeong Heo will join at <span
+	style="color:#ff0033">Kyunghee University</span> as an assistant professor in 
+    March 2023 </p></li>
+</ul>
+<details class="past">
+    <summary>Older news</summary>
+    <ul>
+	<li><span class="date">February 26, 2020</span><p>Bongjun Kim wins the <span
+	style="color:#ff0033">Silver Medal</span> in the Graduate Student
+    Research Competition at CGO 2020! </p></li>
+
+	<li><span class="date">February 3, 2020</span><p>Seonyeong Heo wins the <span
+	style="color:#ff0033">Best Poster Award</span> at the 2020 KIISE
+	Computer Systems Winter Workshop! </p></li>
+
+  <li><span class="date">September 1, 2018</span><p>We are moving from POSTECH to Yonsei
+	University. See you at Yonsei! </p></li>
+
+	<li><span class="date">January 15, 2018</span><p>Seonyeong Heo wins the <span
+	style="color:#ff0033">Best Poster Award</span> at the 2018 KIISE
+	Computer Systems Winter Workshop! </p></li>
+
+	<li><span class="date">April 11, 2017</span><p>Bong Jun Hyun is awarded a <span
+	style="color:#ff0033">Kwangjeong Lee, Chonghwan Educational
+	Foundation (KEF)</span> Graduate Scholarship!</p></li>
+
+	<li><span class="date">March 25, 2015</span><p>Gwangmu Lee is awarded a <span
+	style="color:#ff0033">Korea Foundation
+	for Advanced Study (KFAS)</span> Graduate Scholarship!</p></li>
+
+	<li><span class="date">July 1, 2013</span><p>CoreLab begins at POSTECH. </p></li>
+
+</ul>
+  </details>
+</div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>Compiler Optimization Research Laboratory · School of Electrical and Electronic Engineering, Yonsei University</span>
+    </div>
+  </footer>
+  <div class="style-pick" aria-label="Preview font">
+    <div><b>Font</b><a data-v="times">Times</a><a data-v="gsf">Google Sans Flex</a><a data-v="system">System</a><a data-v="figtree">Figtree</a><a data-v="roboto">Roboto</a><a data-v="opensans">Open Sans</a><a data-v="pretendard">Pretendard</a><a data-v="helvetica">Helvetica</a><a data-v="georgia">Georgia</a><a data-v="baskerville">Baskerville</a><a data-v="garamond">Garamond</a><a data-v="notoserif">Noto Serif</a></div>
+  </div>
+  <script>
+    (function () {
+      var root = document.documentElement, a = document.querySelectorAll('.style-pick a');
+      function mark() {
+        for (var i = 0; i < a.length; i++)
+          a[i].className = root.getAttribute('data-font') === a[i].getAttribute('data-v') ? 'on' : '';
+      }
+      for (var i = 0; i < a.length; i++) a[i].onclick = function () {
+        var v = this.getAttribute('data-v');
+        root.setAttribute('data-font', v);
+        try { localStorage.setItem('font', v); } catch (e) {}
+        mark();
+      };
+      mark();
+    })();
+  </script>
+</body>
+</html>
